@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ella's Home Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: #f5efeb;
+    }
+
+    .container {
+    display: grid;
+    grid-template-columns: 1.2fr 2fr; 
+    grid-template-rows: auto auto auto;
+    gap: 30px;
+    width: 95%;
+    max-width: 1800px; 
+    margin: 20px auto;
+    }
+
+    .banner {
+      background: url(https://i.postimg.cc/h4xKLp1M/Dark-Blue-and-White-Illustrative-Creative-Portfolio-Presentation.png) no-repeat center;
+      background-size: cover;
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      border-radius: 16px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      height: 650px;
+    }
+
+    .box {
+    display: block;
+    border-radius: 16px;
+    padding: 50px; 
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+    .box:hover {
+      transform: scale(1.06);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .box h2 {
+      margin-top: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 600;
+    }
+
+    .box p {
+      margin-top: 12px;
+      font-size: 1.25rem;
+      line-height: 1.7;
+    }
+
+    .about { background: #1f3b73; }
+    .hobbies { background: #f0c96d; }
+    .shows { background: #9bc5de; }
+    .food { background: #df9dab; grid-column: 2; grid-row: 3; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="about.html" class="box about">
+      <h2>About Me ✧</h2>
+      <p><b>Get to know me a little better — who I am and what I love.</b></p>
+    </a>
+
+    <div class="banner" role="img" aria-label="banner"></div>
+
+    <a href="hobbies.html" class="box hobbies">
+      <h2>Hobbies ౨ৎ</h2>
+      <p><b>Take a look at the things I enjoy doing during my free time!</b></p>
+    </a>
+
+    <a href="shows.html" class="box shows">
+      <h2>Shows 📽</h2>
+      <p><b>Here are my favorite movies & series you might want to watch too.</b></p>
+    </a>
+
+    <a href="food.html" class="box food">
+      <h2>Food 𓌉◯𓇋</h2>
+      <p><b>A peek into the dishes and treats that make me happiest.</b></p>
+    </a>
+  </div>
+</body>
+</html>
